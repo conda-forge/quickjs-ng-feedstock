@@ -215,4 +215,5 @@ Feedstock Maintainers
 =====================
 
 * [@dhirschfeld](https://github.com/dhirschfeld/)
+* [@xylar](https://github.com/xylar/)
 
